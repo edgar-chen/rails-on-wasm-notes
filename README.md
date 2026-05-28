@@ -352,6 +352,7 @@ This warning is expected. The app falls back to a non-OPFS SQLite mode which wor
 
 ## References / 參考資料
 
+- [hello-rails — source app for this guide](https://github.com/edgar-chen/hello-rails)
 - [wasmify-rails gem](https://github.com/palkan/wasmify-rails)
 - [Ruby on Rails on WebAssembly (writebook example)](https://writebook-on-wasm.fly.dev/5/ruby-on-rails-on-webassembly)
 - [ruby.wasm](https://github.com/ruby/ruby.wasm)
