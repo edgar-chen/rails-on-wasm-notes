@@ -5,6 +5,8 @@ Running a full Ruby on Rails 7.2 application entirely in the browser via WebAsse
 
 將完整的 Ruby on Rails 7.2 應用程式編譯為 WebAssembly，直接在瀏覽器中運行，初次載入後不需要任何伺服器。
 
+**Source app / 範例應用程式原始碼:** [edgar-chen/hello-rails](https://github.com/edgar-chen/hello-rails)
+
 ---
 
 ## Stack / 技術棧
